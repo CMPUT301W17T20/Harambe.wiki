@@ -96,6 +96,89 @@ Return
 Exceptions:
 Tests:
 
+US 02.01.01
+As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
+Use case name: AddTextReason
+Participants(s): participant
+Goal: the participant can add a textual reason for their mood
+Trigger: participant edits their mood and chooses to add a textual reason
+Precondition: the mood event exists
+Postcondition: a textual reason for the mood is added
+General Flow:
+Choose Add Mood
+Enter reasons in text box
+Save and return
+Exceptions:
+Tests:
 
+US 02.02.01 and US 02.03.01
+As a participant, I want to express the reason why for a mood event using a photograph.
+As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+
+Use case name: AddPhotographReason 
+Participants(s): participant
+Goal: the participant can add a picture as the reason for their mood
+Trigger: participant edits their mood and chooses to add a photographic reason
+Precondition: the mood event exists
+Postcondition: a photographic reason for the mood is added
+General Flow:
+Choose Add Mood
+Choose Add picture
+Pick Picture
+Save and return
+Exceptions: image is not under 65536 bytes
+Tests:
+
+Under exceptions for US 02.02.01
+
+US 02.04.01
+As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
+Use case name: AddSocialSituation 
+Participants(s): participant
+Goal: the participant can add a picture as the reason for their mood
+Trigger: participant edits their mood and chooses to add a social situation for their mood
+Precondition: the mood event exists
+Postcondition: a social situation for the mood is added
+General Flow:
+Choose add Mood
+Choose social situation
+Choose a situation
+Save and return
+Exceptions:
+Tests:
+
+Profile
+US 03.01.01
+As a user, I want a profile with a unique username.
+Use case name: CreateProfile
+Participants(s): participant
+Goal: the participant can create a profile
+Trigger: participant chooses create a profile from the main screen
+Precondition: the chosen username is unique
+Postcondition: a profile is created
+General Flow:
+On sign in screen, choose Sign Up
+Enter User name
+If User name is taken, show “This user already exist”
+If not show “This user is available”
+Finish Signing Up
+Exceptions:
+Tests:
+
+
+Mood History
+US 04.01.01
+As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
+Use case name: ViewMoodList
+Participants(s): participant
+Goal: the participant can choose to view a list of post mood updates sorted in reverse chronological order.
+Trigger: users goes to mood history
+Precondition: at least one mood exists
+Postcondition: past moods are displayed in a list
+General Flow:
+Choose the User Profile
+Mood history is shown in sorted order
+Exceptions:
+Tests:
 
 Glossary and Information Sources
