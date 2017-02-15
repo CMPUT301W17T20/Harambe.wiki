@@ -1,6 +1,8 @@
+# Glossary and Information Sources:
+
 Uses Cases:
 
-US 01.01.01
+## US 01.01.01
 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
 Use Case Name AddMood
 Participants(s): participant
@@ -16,7 +18,7 @@ Exceptions:
 Tests: 
 
 
-US 01.02.01
+## US 01.02.01
 As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
 Use Case name: IncludeEmote
 Participants(s): participant
@@ -33,7 +35,7 @@ Exceptions:
 Tests:
 
 
-US 01.03.01
+## US 01.03.01
 As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
 Use case name: SimilarEmote
 Participants(s): participant
@@ -49,7 +51,7 @@ Exceptions:
 Tests:
 
 
-US 01.04.01
+## US 01.04.01
 As a participant, I want to view a given mood event and all its available details.
 Use Case name: ViewMoodDetails
 Participants(s): participant
@@ -64,7 +66,7 @@ Exceptions:
 Tests:
 
 
-US 01.05.01
+## US 01.05.01
 As a participant, I want to edit the details of a given mood event of mine.
 Use Case name: EditMoodDetails
 Participants(s): participant
@@ -80,7 +82,7 @@ Save and return
 Exceptions:
 Tests:
 
-US 01.06.01
+## US 01.06.01
 As a participant, I want to delete a given mood event of mine.
 Use Case name: DeleteMoodDetails
 Participants(s): participant
@@ -96,7 +98,7 @@ Return
 Exceptions:
 Tests:
 
-US 02.01.01
+## US 02.01.01
 As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
 Use case name: AddTextReason
 Participants(s): participant
@@ -111,7 +113,7 @@ Save and return
 Exceptions:
 Tests:
 
-US 02.02.01 and US 02.03.01
+## US 02.02.01 and US 02.03.01
 As a participant, I want to express the reason why for a mood event using a photograph.
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 
@@ -129,9 +131,7 @@ Save and return
 Exceptions: image is not under 65536 bytes
 Tests:
 
-Under exceptions for US 02.02.01
-
-US 02.04.01
+## US 02.04.01
 As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
 Use case name: AddSocialSituation 
 Participants(s): participant
@@ -148,7 +148,7 @@ Exceptions:
 Tests:
 
 Profile
-US 03.01.01
+## US 03.01.01
 As a user, I want a profile with a unique username.
 Use case name: CreateProfile
 Participants(s): participant
@@ -167,7 +167,7 @@ Tests:
 
 
 Mood History
-US 04.01.01
+## US 04.01.01
 As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
 Use case name: ViewMoodList
 Participants(s): participant
@@ -181,7 +181,7 @@ Mood history is shown in sorted order
 Exceptions:
 Tests:
 
-US 04.02.01
+## US 04.02.01
 As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.
 Use case name: filterMoodList
 Participants(s): participant
@@ -196,7 +196,8 @@ Participant chooses time frames from a pop-up wheel
 Participant his search button
 Exceptions:
 Tests:
-US 04.03.01
+
+## US 04.03.01
 As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
 Use case name: filterMoodList
 Participants(s): participant
@@ -211,7 +212,8 @@ Choose emo state
 A list of Mood is shown with the state
 Exceptions:
 Tests:
-US 04.04.01
+
+## US 04.04.01
 As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
 Use case name: filterMoodList
 Participants(s): participant
@@ -227,7 +229,7 @@ Choose Search
 Exceptions:
 Tests:
 
-Mood Following and Sharing
+## Mood Following and Sharing
 US 05.01.01
 As a participant, I want to ask another participant to follow their most recent mood event.
 Use case name: askPermission
@@ -244,7 +246,7 @@ Exceptions:
 Tests:
 
 
-US 05.02.01
+## US 05.02.01
 As a participant, I want to grant another participant permission to follow my most recent mood event.
 Use case name: grantPermission
 Participants(s): Participant
@@ -258,7 +260,8 @@ Participant can choose yes or no to allow the participant to follow
 Requesting participant is notified if they have permission or not.
 Exceptions:
 Tests:
-US 05.03.01
+
+## US 05.03.01
 As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
 Use case name: recentFollowedSorted
 Participants(s): Participant
@@ -271,5 +274,3 @@ Participant clicks the filter button
 List is filtered by the requested parameters
 Exceptions:
 Tests:
-
-Glossary and Information Sources
