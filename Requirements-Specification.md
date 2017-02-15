@@ -75,4 +75,36 @@ Save and return
 Exceptions:
 Tests:
 
+US 01.06.01
+As a participant, I want to delete a given mood event of mine.
+Use Case name: DeleteMoodDetails
+Participants(s): participant
+Goal: the participant can delete mood events
+Trigger: the participant selects a mood event in their mood history and chooses to delete
+Precondition: the mood event exists
+Postcondition: the mood event is deleted
+General Flow:
+Choose a Mood that is the participant's
+Show detail of the mood
+Choose delete
+Return
+Exceptions:
+Tests:
+
+US 02.01.01
+As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
+Use case name: AddTextReason
+Participants(s): participant
+Goal: the participant can add a textual reason for their mood
+Trigger: participant edits their mood and chooses to add a textual reason
+Precondition: the mood event exists
+Postcondition: a textual reason for the mood is added
+General Flow:
+Choose Add Mood
+Enter reasons in text box
+Save and return
+Exceptions:
+Tests:
+
+
 Glossary and Information Sources
