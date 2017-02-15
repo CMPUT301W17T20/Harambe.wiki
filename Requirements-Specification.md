@@ -3,34 +3,45 @@
 Uses Cases:
 
 ## US 01.01.01
+
 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
+
 Use Case Name AddMood
+
 Participants(s): participant
+
 Goal: The user can add moods to their mood history
+
 Trigger: user chooses to add a mood
+
 Precondition: participant registered for an account
+
 Postcondition: User successfully adds a mood that is visible in their mood history
+
 General Flow:
-Choose Add Mood
-Enter Details
-Save and return
+
+1. Choose Add Mood
+2. Enter Details
+3. Save and return
+
 Exceptions:
+
 Tests: 
 
 
 ## US 01.02.01
 As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
-Use Case name: IncludeEmote
-Participants(s): participant
-Goal: include emotional states
-Trigger: user include emotional states when adding Mood
-Precondition: user adding mood
-Postcondition: emotional state added to Mood
-General Flow: 
-Choose add Mood
-Choose add Emo state
-Choose Emo state
-Post Mood
+* Use Case name: IncludeEmote
+* Participants(s): participant
+* Goal: include emotional states
+* Trigger: user include emotional states when adding Mood
+* Precondition: user adding mood
+* Postcondition: emotional state added to Mood
+* General Flow: 
+1. Choose add Mood
+2. Choose add Emo state
+3. Choose Emo state
+4. Post Mood
 Exceptions: 
 Tests:
 
