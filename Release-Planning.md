@@ -1,5 +1,75 @@
-By project part 4:
+## **By project part 4**
 
+_Finish most that can be done offline_
 
+**Moods**
 
-By project part 5:
+US 01.01.01 AddMood
+
+> The user can add moods to their mood history
+
+US 01.02.01 IncludeEmote
+
+> Include emotional states
+
+US 01.03.01 SimilarEmote
+
+> An Emotional state stay identical in every view
+
+US 01.04.01 ViewMoodDetails
+
+> The participant can view mood details
+
+US 01.05.01 EditMoodDetails
+
+> The participant can edit mood details
+
+US 01.06.01 DeleteMoodDetails
+
+> The participant can delete mood events
+
+US 02.01.01 AddTextReason
+
+> The participant can add a textual reason for their mood
+
+US 02.02.01 and US 02.03.01 AddPhotographReason 
+
+> The participant can add a picture as the reason for their mood (<65536 bytes)
+
+US 02.04.01 AddSocialSituation 
+
+> The participant can add a social situation as the reason for their mood
+
+**Profile**
+
+US 03.01.01 CreateProfile
+
+> The user can create a profile
+
+**Mood History**
+
+US 04.01.01 ViewMoodList
+
+> The participant can choose to view a list of post mood updates sorted in reverse chronological order.
+
+US 04.02.01 and US 04.03.01 and US 04.04.01 filterMoodList
+
+> Change display of mood list such that it only shows mood events in a certain time frame
+
+**Geolocation and Maps**
+
+US 06.01.01 addLocation
+
+> Add user’s current location attached to mood event
+
+US 06.02.01 seeMapHistory
+
+> To see a map that contains mood events, in the user’s mood history list, based on their location
+
+**Offline Behavior**
+
+US 07.01.01 UseOffline
+
+> Modification made to mood event offline will be sent online when connected to internet
+
+**## By project part 5:**
