@@ -72,4 +72,5 @@ US 07.01.01 UseOffline
 
 > Modification made to mood event offline will be sent online when connected to internet
 
-**## By project part 5:**
+
+## **By project part 5:**
