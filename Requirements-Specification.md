@@ -15,6 +15,7 @@ Save and return
 Exceptions:
 Tests: 
 
+
 US 01.02.01
 As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
 Use Case name: IncludeEmote
@@ -30,6 +31,8 @@ Choose Emo state
 Post Mood
 Exceptions: 
 Tests:
+
+
 US 01.03.01
 As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
 Use case name: SimilarEmote
@@ -59,6 +62,8 @@ Choose a Mood
 Show details of that Mood
 Exceptions:
 Tests:
+
+
 US 01.05.01
 As a participant, I want to edit the details of a given mood event of mine.
 Use Case name: EditMoodDetails
@@ -91,20 +96,6 @@ Return
 Exceptions:
 Tests:
 
-US 02.01.01
-As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
-Use case name: AddTextReason
-Participants(s): participant
-Goal: the participant can add a textual reason for their mood
-Trigger: participant edits their mood and chooses to add a textual reason
-Precondition: the mood event exists
-Postcondition: a textual reason for the mood is added
-General Flow:
-Choose Add Mood
-Enter reasons in text box
-Save and return
-Exceptions:
-Tests:
 
 
 Glossary and Information Sources
