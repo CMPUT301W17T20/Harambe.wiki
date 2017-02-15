@@ -181,4 +181,95 @@ Mood history is shown in sorted order
 Exceptions:
 Tests:
 
+US 04.02.01
+As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.
+Use case name: filterMoodList
+Participants(s): participant
+Goal: change display of mood list such that it only shows mood events in a certain time frame
+Trigger: user views mood list and chooses to filter the results
+Precondition: the users knows by which filter they want to sort the mood list
+Postcondition: the displayed mood list is changed to show only moods in a certain time frame
+General Flow:
+Participant goes to view their mood history
+Participant hits the filter button
+Participant chooses time frames from a pop-up wheel
+Participant his search button
+Exceptions:
+Tests:
+US 04.03.01
+As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
+Use case name: filterMoodList
+Participants(s): participant
+Goal: filter the list such that only moods if a certain emotional state are displayed
+Trigger: user views mood history and chooses to filter result by emotional state
+Precondition: user knows what emotional state they wish to search by
+Postcondition: mood list displays only moods with a particular emotional state
+General Flow:
+Go to their mood history
+Choose Filter
+Choose emo state
+A list of Mood is shown with the state
+Exceptions:
+Tests:
+US 04.04.01
+As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
+Use case name: filterMoodList
+Participants(s): participant
+Goal: change displayed mood history list such that only moods with reasons that contain certain text are displayed
+Trigger: user views mood history and chooses to sort by a given word
+Precondition: user knows which word they wish to filter by
+Postcondition: displayed mood list is changed such that only moods that gave reasons containing the search text are shown.
+General Flow:
+Go to their mood history
+Choose filter
+Enter words to find in Reason text box
+Choose Search
+Exceptions:
+Tests:
+
+Mood Following and Sharing
+US 05.01.01
+As a participant, I want to ask another participant to follow their most recent mood event.
+Use case name: askPermission
+Participants(s): participant
+Goal: To ask another user to follow their most recent mood event
+Trigger:
+Precondition: Participant has another participant's mood event
+Postcondition: Participant successfully follows another participant's mood event
+General Flow:
+Participant chooses another participant’s mood event
+Pop-up to send request to the other participant to allow permission
+Participant is notified when a choice is made.
+Exceptions:
+Tests:
+
+
+US 05.02.01
+As a participant, I want to grant another participant permission to follow my most recent mood event.
+Use case name: grantPermission
+Participants(s): Participant
+Goal: To grant another participant permission to follow most recent mood event
+Trigger: 
+Precondition: Another participant asks for permission 
+Postcondition: Participant can now follow your mood event
+General Flow: 
+Notification or pop up to tell participant that another user wants permission for a particular mood event
+Participant can choose yes or no to allow the participant to follow
+Requesting participant is notified if they have permission or not.
+Exceptions:
+Tests:
+US 05.03.01
+As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
+Use case name: recentFollowedSorted
+Participants(s): Participant
+Goal: To view a list of most recent mood events of the participants that they are following, sorted by date and time, in reverse chronological order
+Trigger:
+Precondition: 
+Postcondition: Participant can now view a list of mod recent modd events of the participants that they are following, sorted by date and time, in reverse chronological order.
+General Flow:
+Participant clicks the filter button
+List is filtered by the requested parameters
+Exceptions:
+Tests:
+
 Glossary and Information Sources
