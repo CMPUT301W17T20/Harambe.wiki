@@ -630,7 +630,7 @@ Participants(s): participant
 
 Goal: Show Mood event that is recently posted and within 5km of current location by their posters (and their emo state if available) on map
 
-Trigger: Choose Map then choose Near Me
+Trigger: Add location distance as a filter
 
 Precondition: 
 
@@ -638,9 +638,9 @@ Postcondition: Map is shown with Moods satisfy the requirements
 
 General Flow:
 
-1. Choose Map
-1. Choose ‘near me’ option
-1. Map is shown with mood event recently added within 5km
+1. Choose filter
+1. Set furthest distance of moods to show
+1. Map is shown with mood event recently added within filtered distance
 
 Exceptions:
 
