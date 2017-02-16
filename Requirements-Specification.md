@@ -21,16 +21,16 @@ Postcondition: User successfully adds a mood that is visible in their mood histo
 General Flow:
 
 1. Choose Add Mood
-2. Enter Details
-3. Save and return
+1. Enter Details
+1. Save and return
 
 Exceptions:
 
 Tests: 
 
 
-## US 01.02.01
-### As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
+### US 01.02.01
+#### As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
 
 Use Case name: IncludeEmote
 
@@ -45,16 +45,18 @@ Precondition: user adding mood
 Postcondition: emotional state added to Mood
 
 General Flow: 
+
 1. Choose add Mood
-2. Choose add Emo state
-3. Choose Emo state
-4. Post Mood
+1. Choose add Emo state
+1. Choose Emo state
+1. Post Mood
+
 Exceptions: 
 Tests:
 
 
-## US 01.03.01
-### As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
+### US 01.03.01
+#### As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
 
 Use case name: SimilarEmote
 
@@ -69,27 +71,37 @@ Precondition: Emo state exists
 Postcondition: After switching views, the emo state doesn’t change
 
 General Flow:
+
 1. View some Mood with Emo state
-2. Switch view
-3. Emo state remain unchanged
+1. Switch view
+1. Emo state remain unchanged
 
 Exceptions:
 
 Tests:
 
 
-## US 01.04.01
-As a participant, I want to view a given mood event and all its available details.
+### US 01.04.01
+#### As a participant, I want to view a given mood event and all its available details.
 Use Case name: ViewMoodDetails
+
 Participants(s): participant
+
 Goal: the participant can view mood details
+
 Trigger: the participant selects a mood event in their mood history
+
 Precondition: the mood event exists
+
 Postcondition: a mood’s details is shown
+
 General Flow:
-Choose a Mood
-Show details of that Mood
+
+1. Choose a Mood
+1. Show details of that Mood
+
 Exceptions:
+
 Tests:
 
 
