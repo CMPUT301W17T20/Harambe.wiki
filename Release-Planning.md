@@ -74,3 +74,23 @@ US 07.01.01 UseOffline
 
 
 ## **By project part 5:**
+
+Mood Following and Sharing
+
+US 05.01.01 askPermission
+
+US 05.02.01 grantPermission
+
+US 05.03.01 recentFollowedSorted
+
+US 05.04.01 recentWeekList
+
+US 05.05.01 filterFollowByEmo
+
+US 05.06.01 filterFollowByReason
+
+Geolocation and Maps
+
+US 06.03.01 SeeMapFollowing
+
+US 06.04.01 showMoodByMap
