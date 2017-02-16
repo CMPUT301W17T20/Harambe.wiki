@@ -4,9 +4,9 @@ Uses Cases:
 
 ## US 01.01.01
 
-As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
+# As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
 
-Use Case Name AddMood
+Use Case Name: AddMood
 
 Participants(s): participant
 
@@ -30,14 +30,21 @@ Tests:
 
 
 ## US 01.02.01
-As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
-* Use Case name: IncludeEmote
-* Participants(s): participant
-* Goal: include emotional states
-* Trigger: user include emotional states when adding Mood
-* Precondition: user adding mood
-* Postcondition: emotional state added to Mood
-* General Flow: 
+# As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
+
+Use Case name: IncludeEmote
+
+Participants(s): participant
+
+Goal: include emotional states
+
+Trigger: user include emotional states when adding Mood
+
+Precondition: user adding mood
+
+Postcondition: emotional state added to Mood
+
+General Flow: 
 1. Choose add Mood
 2. Choose add Emo state
 3. Choose Emo state
@@ -47,18 +54,27 @@ Tests:
 
 
 ## US 01.03.01
-As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
+# As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
+
 Use case name: SimilarEmote
+
 Participants(s): participant
+
 Goal: an Emo state stay identical in every view
+
 Trigger: switch view
+
 Precondition: Emo state exists
+
 Postcondition: After switching views, the emo state doesn’t change
+
 General Flow:
-View some Mood with Emo state
-Switch view
-Emo state remain unchanged
+1. View some Mood with Emo state
+2. Switch view
+3. Emo state remain unchanged
+
 Exceptions:
+
 Tests:
 
 
