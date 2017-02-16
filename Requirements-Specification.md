@@ -441,3 +441,212 @@ General Flow:
 Exceptions:
 
 Tests:
+
+## US 05.04.01
+### As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week.
+
+Use case name: recentWeekList
+
+Participants(s): Participant
+
+Goal: To filter mood list to show moods that happened in the most recent week
+
+Trigger:
+
+Precondition: Participant has a list of moods 
+
+Postcondition:
+
+General Flow:
+
+1. Participant clicks the filter button
+1. List is filtered by the requested parameters
+
+Exceptions:
+
+Tests:
+
+## US 05.05.01
+### As a participant, I want to filter my mood following list to show only mood events with a particular emotional state.
+
+Use case name: filterFollowByEmo
+	
+Participants(s): participant
+
+Goal: To filter moods by a particular emotional state
+
+Trigger: Choose Filter and search
+
+Precondition: There is a following list
+
+Postcondition: List of moods are now filtered by that particular emotional state
+
+General Flow:
+
+1. Choose filter
+1. Choose The Emo state
+1. Search
+
+Exceptions:
+
+Tests:
+
+## US 05.06.01
+### As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.
+
+Use case name: filterFollowByReason
+
+Participants(s): Participant
+
+Goal: User filters mood list to show matches from a certain word
+
+Trigger: Choose Filter, enter reason and search
+
+Precondition: Following list exist
+
+Postcondition: A list that satisfy the search is returned
+
+General Flow:
+
+1. Choose Filter
+1. Enter words to search in Reason text box
+1. Search
+
+Exceptions:
+
+Tests:
+
+## Geolocation and Maps
+
+## US 06.01.01
+
+### As a participant, I want to optionally attach my current location to a mood event.
+
+Use case name: addLocation
+
+Participants(s): participant
+
+Goal: Add user’s current location attached to mood event
+
+Trigger: User selects option to attach current location
+
+Precondition: Mood event exists and have access to user's current location
+
+Postcondition: Current location attached to mood condition
+
+General Flow:
+
+1. Choose Add Mood
+1. Choose Location
+1. Post the Mood
+
+Exceptions:
+
+Tests:
+
+## US 06.02.01
+### As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).
+
+Use case name: seeMapHistory
+
+Participants(s): participant
+
+Goal: To see a map that contains mood events, in the user’s mood history list, based on their location
+
+Trigger: User opens map and chooses to show moods from mood history list
+
+Precondition: 
+
+Postcondition: Map containing mood events from mood history list at their respective locations are shown
+
+General Flow:
+
+1. Choose Map
+1. Choose ‘my history’ option
+1. Map is shown with mood events from mood history list
+
+Exceptions:
+
+Tests:
+
+## US 06.03.01
+### As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).
+
+Use case name: SeeMapFollowing
+
+Participants(s): participant
+
+Goal: To show a map that contains mood events, in the user’s mood following list, based on their location
+
+Trigger: User opens maps and chooses to show moods from mood following list
+
+Precondition: Want to see the map of Mood
+
+Postcondition: Map containing mood events from mood following list at their respective locations are shown
+
+General Flow:
+
+1. Choose Map
+1. Choose ‘following’ option
+1. Map is shown with mood event from following list
+1. Return 
+
+Exceptions:
+
+Tests:
+
+## US 06.04.01
+
+### As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.
+
+Use case name:  showMoodByMap
+
+Participants(s): participant
+
+Goal: Show Mood event that is recently posted and within 5km of current location by their posters (and their emo state if available) on map
+
+Trigger: Choose Map then choose Near Me
+
+Precondition: 
+
+Postcondition: Map is shown with Moods satisfy the requirements
+
+General Flow:
+
+1. Choose Map
+1. Choose ‘near me’ option
+1. Map is shown with mood event recently added within 5km
+
+Exceptions:
+
+Tests:
+
+## Offline Behavior
+
+## US 07.01.01
+
+### As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.
+
+Use case name: UseOffline
+
+Participants(s): participant
+
+Goal: Modification made to mood event offline will be sent online when connected to internet
+
+Trigger: Obtained connection to internet
+
+Precondition: Modified mood event offline
+
+Postcondition: Modification synchronized
+
+General Flow: 
+
+1. Choose a Mood
+1. Choose Edit
+1. Prompt “Offline changes will take place when Online”
+1. Choose Save
+1. Return
+
+Exceptions:
+
+Tests:
