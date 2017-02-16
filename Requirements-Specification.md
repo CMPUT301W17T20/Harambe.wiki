@@ -480,7 +480,7 @@ Trigger:
 
 Precondition: Participant has a list of moods 
 
-Postcondition:
+Postcondition: List of moods are now filtered by those that happened in the most recent week
 
 General Flow:
 
