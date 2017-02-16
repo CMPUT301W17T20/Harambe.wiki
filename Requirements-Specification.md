@@ -1,5 +1,30 @@
 # Glossary and Information Sources:
 
+**Administrator**: Oversees the participant events and makes sure that certain guidelines are followed by the participant.
+
+**Emoticon**: A picture representation of a facial expression 
+
+**Emotional State**: A state of an individual's emotions
+
+**Map**: A graphical representation of an area of land showing physical features.
+
+**Mood**: A state of mind. In the app it will be defined as anger, confusion, disgust, fear, happiness, sadness, shame and surprise.
+
+**Online**: a state of a mobile phone connected to the Internet.
+
+**Offline**: a state of a mobile phone not connected to the Internet.
+
+**Participant**: The base user that can create and access mood events that relate to them. They are given the ability to view other participant's mood events.
+
+**Permission**: To allow something to happen.
+
+**Synchronized**: To be up to date.
+
+**Trigger**: an event that causes an emotional event to occur to a participant.
+
+# External References:
+Android Clock App
+
 # Uses Cases:
 
 ### US 01.01.01
