@@ -23,7 +23,7 @@
 **Trigger**: an event that causes an emotional event to occur to a participant.
 
 # External References:
-Android Clock App
+Android Clock App - https://play.google.com/store/apps/details?id=com.google.android.deskclock&hl=en
 
 # Uses Cases:
 
