@@ -83,6 +83,7 @@ Tests:
 
 ### US 01.04.01
 #### As a participant, I want to view a given mood event and all its available details.
+
 Use Case name: ViewMoodDetails
 
 Participants(s): participant
@@ -106,210 +107,337 @@ Tests:
 
 
 ## US 01.05.01
-As a participant, I want to edit the details of a given mood event of mine.
+#### As a participant, I want to edit the details of a given mood event of mine.
+
 Use Case name: EditMoodDetails
+
 Participants(s): participant
+
 Goal: the participant can edit mood details
+
 Trigger: the participant selects a mood event in their mood history and chooses to edit
+
 Precondition: the mood event exists
+
 Postcondition: the mood is edited with new details
+
 General Flow:
-Choose a Mood that belong to that participant
-Show details of that Mood
-Choose the option to modify the Mood
-Save and return
+
+1. Choose a Mood that belong to that participant
+1. Show details of that Mood
+1. Choose the option to modify the Mood
+1. Save and return
+
 Exceptions:
+
 Tests:
 
 ## US 01.06.01
-As a participant, I want to delete a given mood event of mine.
+#### As a participant, I want to delete a given mood event of mine.
+
 Use Case name: DeleteMoodDetails
+
 Participants(s): participant
+
 Goal: the participant can delete mood events
+
 Trigger: the participant selects a mood event in their mood history and chooses to delete
+
 Precondition: the mood event exists
+
 Postcondition: the mood event is deleted
+
 General Flow:
-Choose a Mood that is the participant's
-Show detail of the mood
-Choose delete
-Return
+
+1. Choose a Mood that is the participant's
+1. Show detail of the mood
+1. Choose delete
+1. Return
+
 Exceptions:
+
 Tests:
 
 ## US 02.01.01
-As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
+#### As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
+
 Use case name: AddTextReason
+
 Participants(s): participant
+
 Goal: the participant can add a textual reason for their mood
+
 Trigger: participant edits their mood and chooses to add a textual reason
+
 Precondition: the mood event exists
+
 Postcondition: a textual reason for the mood is added
+
 General Flow:
-Choose Add Mood
-Enter reasons in text box
-Save and return
+
+1. Choose Add Mood
+1. Enter reasons in text box
+1. Save and return
+
 Exceptions:
+
 Tests:
 
 ## US 02.02.01 and US 02.03.01
-As a participant, I want to express the reason why for a mood event using a photograph.
-As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+#### As a participant, I want to express the reason why for a mood event using a photograph.
+#### As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 
 Use case name: AddPhotographReason 
+
 Participants(s): participant
+
 Goal: the participant can add a picture as the reason for their mood
+
 Trigger: participant edits their mood and chooses to add a photographic reason
+
 Precondition: the mood event exists
+
 Postcondition: a photographic reason for the mood is added
+
 General Flow:
-Choose Add Mood
-Choose Add picture
-Pick Picture
-Save and return
+
+1. Choose Add Mood
+1. Choose Add picture
+1. Pick Picture
+1. Save and return
+
 Exceptions: image is not under 65536 bytes
+
 Tests:
 
 ## US 02.04.01
-As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
+#### As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
+
 Use case name: AddSocialSituation 
+
 Participants(s): participant
+
 Goal: the participant can add a picture as the reason for their mood
+
 Trigger: participant edits their mood and chooses to add a social situation for their mood
+
 Precondition: the mood event exists
+
 Postcondition: a social situation for the mood is added
+
 General Flow:
-Choose add Mood
-Choose social situation
-Choose a situation
-Save and return
+
+1. Choose add Mood
+1. Choose social situation
+1. Choose a situation
+1. Save and return
+
 Exceptions:
+
 Tests:
 
 Profile
 ## US 03.01.01
-As a user, I want a profile with a unique username.
+#### As a user, I want a profile with a unique username.
+
 Use case name: CreateProfile
+
 Participants(s): participant
+
 Goal: the participant can create a profile
+
 Trigger: participant chooses create a profile from the main screen
+
 Precondition: the chosen username is unique
+
 Postcondition: a profile is created
+
 General Flow:
-On sign in screen, choose Sign Up
-Enter User name
-If User name is taken, show “This user already exist”
-If not show “This user is available”
-Finish Signing Up
+
+1. On sign in screen, choose Sign Up
+1. Enter User name
+1. If User name is taken, show “This user already exist”
+1. If not show “This user is available”
+1. Finish Signing Up
+
 Exceptions:
+
 Tests:
 
 
 Mood History
 ## US 04.01.01
-As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
+#### As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
+
 Use case name: ViewMoodList
+
 Participants(s): participant
+
 Goal: the participant can choose to view a list of post mood updates sorted in reverse chronological order.
+
 Trigger: users goes to mood history
+
 Precondition: at least one mood exists
+
 Postcondition: past moods are displayed in a list
+
 General Flow:
-Choose the User Profile
-Mood history is shown in sorted order
+
+1. Choose the User Profile
+1. Mood history is shown in sorted order
+
 Exceptions:
+
 Tests:
 
 ## US 04.02.01
 As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.
+
 Use case name: filterMoodList
+
 Participants(s): participant
+
 Goal: change display of mood list such that it only shows mood events in a certain time frame
+
 Trigger: user views mood list and chooses to filter the results
+
 Precondition: the users knows by which filter they want to sort the mood list
+
 Postcondition: the displayed mood list is changed to show only moods in a certain time frame
+
 General Flow:
-Participant goes to view their mood history
-Participant hits the filter button
-Participant chooses time frames from a pop-up wheel
-Participant his search button
+
+1. Participant goes to view their mood history
+1. Participant hits the filter button
+1. Participant chooses time frames from a pop-up wheel
+1. Participant his search button
+
 Exceptions:
+
 Tests:
 
 ## US 04.03.01
-As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
+#### As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
+
 Use case name: filterMoodList
+
 Participants(s): participant
+
 Goal: filter the list such that only moods if a certain emotional state are displayed
+
 Trigger: user views mood history and chooses to filter result by emotional state
+
 Precondition: user knows what emotional state they wish to search by
+
 Postcondition: mood list displays only moods with a particular emotional state
+
 General Flow:
-Go to their mood history
-Choose Filter
-Choose emo state
-A list of Mood is shown with the state
+
+1. Go to their mood history
+1. Choose Filter
+1. Choose emo state
+1. A list of Mood is shown with the state
+
 Exceptions:
+
 Tests:
 
 ## US 04.04.01
-As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
+#### As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
+
 Use case name: filterMoodList
+
 Participants(s): participant
+
 Goal: change displayed mood history list such that only moods with reasons that contain certain text are displayed
+
 Trigger: user views mood history and chooses to sort by a given word
+
 Precondition: user knows which word they wish to filter by
+
 Postcondition: displayed mood list is changed such that only moods that gave reasons containing the search text are shown.
+
 General Flow:
-Go to their mood history
-Choose filter
-Enter words to find in Reason text box
-Choose Search
+
+1. Go to their mood history
+1. Choose filter
+1. Enter words to find in Reason text box
+1. Choose Search
+
 Exceptions:
+
 Tests:
 
 ## Mood Following and Sharing
-US 05.01.01
-As a participant, I want to ask another participant to follow their most recent mood event.
+## US 05.01.01
+#### As a participant, I want to ask another participant to follow their most recent mood event.
+
 Use case name: askPermission
+
 Participants(s): participant
+
 Goal: To ask another user to follow their most recent mood event
 Trigger:
+
 Precondition: Participant has another participant's mood event
+
 Postcondition: Participant successfully follows another participant's mood event
+
 General Flow:
-Participant chooses another participant’s mood event
-Pop-up to send request to the other participant to allow permission
-Participant is notified when a choice is made.
+
+1. Participant chooses another participant’s mood event
+1. Pop-up to send request to the other participant to allow permission
+1. Participant is notified when a choice is made.
+
 Exceptions:
+
 Tests:
 
 
 ## US 05.02.01
-As a participant, I want to grant another participant permission to follow my most recent mood event.
+#### As a participant, I want to grant another participant permission to follow my most recent mood event.
+
 Use case name: grantPermission
+
 Participants(s): Participant
+
 Goal: To grant another participant permission to follow most recent mood event
 Trigger: 
+
 Precondition: Another participant asks for permission 
+
 Postcondition: Participant can now follow your mood event
+
 General Flow: 
-Notification or pop up to tell participant that another user wants permission for a particular mood event
-Participant can choose yes or no to allow the participant to follow
-Requesting participant is notified if they have permission or not.
+
+1. Notification or pop up to tell participant that another user wants permission for a particular mood event
+1. Participant can choose yes or no to allow the participant to follow
+1. Requesting participant is notified if they have permission or not.
+
 Exceptions:
+
 Tests:
 
 ## US 05.03.01
-As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
+#### As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
+
 Use case name: recentFollowedSorted
+
 Participants(s): Participant
+
 Goal: To view a list of most recent mood events of the participants that they are following, sorted by date and time, in reverse chronological order
+
 Trigger:
+
 Precondition: 
+
 Postcondition: Participant can now view a list of mod recent modd events of the participants that they are following, sorted by date and time, in reverse chronological order.
+
 General Flow:
-Participant clicks the filter button
-List is filtered by the requested parameters
+
+1. Participant clicks the filter button
+1. List is filtered by the requested parameters
+
 Exceptions:
+
 Tests:
