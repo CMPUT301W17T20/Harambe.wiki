@@ -666,11 +666,9 @@ Postcondition: Modification synchronized
 
 General Flow: 
 
-1. Choose a Mood
-1. Choose Edit
-1. Prompt “Offline changes will take place when Online”
-1. Choose Save
-1. Return
+1. User makes changes offline
+1. User connects to internet
+1. Changes synchronized
 
 Exceptions:
 
