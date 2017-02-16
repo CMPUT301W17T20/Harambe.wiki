@@ -236,7 +236,7 @@ Exceptions:
 
 Tests:
 
-Profile
+## Profile
 ## US 03.01.01
 #### As a user, I want a profile with a unique username.
 
@@ -265,7 +265,7 @@ Exceptions:
 Tests:
 
 
-Mood History
+## Mood History
 ## US 04.01.01
 #### As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
 
