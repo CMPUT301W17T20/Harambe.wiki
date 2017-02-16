@@ -4,7 +4,7 @@ Uses Cases:
 
 ## US 01.01.01
 
-# As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
+### As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
 
 Use Case Name: AddMood
 
@@ -30,7 +30,7 @@ Tests:
 
 
 ## US 01.02.01
-# As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
+### As a participant, I want the emotional states to include at least: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
 
 Use Case name: IncludeEmote
 
@@ -54,7 +54,7 @@ Tests:
 
 
 ## US 01.03.01
-# As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
+### As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
 
 Use case name: SimilarEmote
 
