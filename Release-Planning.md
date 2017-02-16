@@ -1,4 +1,22 @@
-## **By project part 4**
+## Project Plan:
+### By part 3 (27th Feb):
+* Design key attributes and methods for classes - 22th Feb
+* UML class diagrams - 22th Feb
+* Create unit tests - 24th Feb
+
+### By part 4 (March 13th):
+* Adding, viewing, editing, and deleting mood (includes adding reasons and emoticons) -  3rd Mar
+* Filters for Moods - 10th Mar
+* Display map containing moods from mood history - 10th Mar
+
+### By part 5 (April 3rd):
+* Profile creation - 17th Mar
+* Implement follower list - 17th Mar
+* Make sure follower list works with map - 24th Mar
+* Bug fixing - 2nd April
+
+
+## **Use cases to be done by project part 4**
 
 _Finish most that can be done offline_
 
@@ -73,7 +91,7 @@ US 07.01.01 UseOffline
 > Modification made to mood event offline will be sent online when connected to internet
 
 
-## **By project part 5:**
+## **Use cases to be done by project part 5:**
 
 Mood Following and Sharing
 
