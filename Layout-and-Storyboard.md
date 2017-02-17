@@ -8,3 +8,6 @@
 
 [Link to mockup](https://raw.githubusercontent.com/CMPUT301W17T20/Harambe/master/doc/images/moodly_mockup.png)
 ![](https://raw.githubusercontent.com/CMPUT301W17T20/Harambe/master/doc/images/moodly_mockup.png)
+
+[Link to useCase video](https://dl.dropboxusercontent.com/u/111988/useCase.mov)
+![](https://dl.dropboxusercontent.com/u/111988/useCase.mov)
