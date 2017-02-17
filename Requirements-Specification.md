@@ -76,6 +76,7 @@ General Flow:
 1. Choose Emo state
 1. Post Mood
 Exceptions: No emotional state chosen
+
 Tests: Can the users choose emotional states and include Mood when adding Mood?
 
 
@@ -101,9 +102,9 @@ General Flow:
 1. Switch view
 1. Emo state remain unchanged
 
-Exceptions:
+Exceptions: Moods view are not showen with identical colors 
 
-Tests: Can the users make Emo state be identical when they are viewing Moods?
+Tests: Can the users make Emo state be identical？
  
 
 ### US 01.04.01
@@ -127,7 +128,8 @@ General Flow:
 1. Show details of that Mood
 
 Exceptions: Empty mood list
-Tests: Do the users view a mood’s details?
+
+Tests: Can the users view a mood’s details?
 
 
 
@@ -153,7 +155,7 @@ General Flow:
 1. Choose the option to modify the Mood
 1. Save and return
 
-Exceptions:
+Exceptions: Edited moods can not be saved
 
 Tests: Can the users edit mood’s details and save it?
 
@@ -180,7 +182,7 @@ General Flow:
 1. Choose delete
 1. Return
 
-Exceptions:
+Exceptions: Moods cannot be removed from history list
 
 Tests:Can the users choose a previous mood and delete it?
 
@@ -259,7 +261,7 @@ General Flow:
 1. Choose a situation
 1. Save and return
 
-Exceptions:
+Exceptions: No situaton added with picture
 
 Tests: Can the users add a social situation as the reason for their mood?
 
@@ -316,6 +318,7 @@ General Flow:
 Exceptions: No mood events exist
 
 Tests: Can the app shows previous mood as a list in reverse chronological order.
+
 
 ## US 04.02.01
 As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.
@@ -416,7 +419,7 @@ General Flow:
 1. Pop-up to send request to the other participant to allow permission
 1. Participant is notified when a choice is made.
 
-Exceptions:
+Exceptions: 
 
 Tests: Did the other participant receive a follow request?
 
