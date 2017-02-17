@@ -11,3 +11,4 @@
 
 [Link to useCase video](https://dl.dropboxusercontent.com/u/111988/useCase.mov)
 ![](https://dl.dropboxusercontent.com/u/111988/useCase.mov)
+<video src="https://dl.dropboxusercontent.com/u/111988/useCase.mov" width="450" height="844" controls preload></video>
