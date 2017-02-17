@@ -75,6 +75,7 @@ General Flow:
 1. Choose add Emo state
 1. Choose Emo state
 1. Post Mood
+
 Exceptions: No emotional state chosen
 
 Tests: Can the users choose emotional states and include Mood when adding Mood?
