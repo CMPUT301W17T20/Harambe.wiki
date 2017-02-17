@@ -1,6 +1,6 @@
 # Glossary and Information Sources:
 
-**Administrator**: Oversees the participant events and makes sure that certain guidelines are followed by the participant.
+**111111Administrator**: Oversees the participant events and makes sure that certain guidelines are followed by the participant.
 
 **Emoticon**: A picture representation of a facial expression 
 
@@ -632,7 +632,7 @@ Goal: Show Mood event that is recently posted and within 5km of current location
 
 Trigger: Add location distance as a filter
 
-Precondition: 
+Precondition: 1
 
 Postcondition: Map is shown with Moods satisfy the requirements
 
