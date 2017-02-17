@@ -1,6 +1,6 @@
 # Glossary and Information Sources:
 
-**111111Administrator**: Oversees the participant events and makes sure that certain guidelines are followed by the participant.
+**Administrator**: Oversees the participant events and makes sure that certain guidelines are followed by the participant.
 
 **Emoticon**: A picture representation of a facial expression 
 
@@ -49,9 +49,9 @@ General Flow:
 1. Enter Details
 1. Save and return
 
-Exceptions:
+Exceptions: Cannot add mood due to missing: emotional state.
 
-Tests: 
+Tests: Can the users add moods to their mood history?
 
 
 ### US 01.02.01
@@ -75,9 +75,9 @@ General Flow:
 1. Choose add Emo state
 1. Choose Emo state
 1. Post Mood
+Exceptions: No emotional state chosen
+Tests: Can the users choose emotional states and include Mood when adding Mood?
 
-Exceptions: 
-Tests:
 
 
 ### US 01.03.01
@@ -103,8 +103,8 @@ General Flow:
 
 Exceptions:
 
-Tests:
-
+Tests: Can the users make Emo state be identical when they are viewing Moods?
+ 
 
 ### US 01.04.01
 #### As a participant, I want to view a given mood event and all its available details.
@@ -126,9 +126,9 @@ General Flow:
 1. Choose a Mood
 1. Show details of that Mood
 
-Exceptions:
+Exceptions: Empty mood list
+Tests: Do the users view a mood’s details?
 
-Tests:
 
 
 ## US 01.05.01
@@ -155,7 +155,8 @@ General Flow:
 
 Exceptions:
 
-Tests:
+Tests: Can the users edit mood’s details and save it?
+
 
 ## US 01.06.01
 #### As a participant, I want to delete a given mood event of mine.
@@ -181,7 +182,7 @@ General Flow:
 
 Exceptions:
 
-Tests:
+Tests:Can the users choose a previous mood and delete it?
 
 ## US 02.01.01
 #### As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
@@ -204,9 +205,10 @@ General Flow:
 1. Enter reasons in text box
 1. Save and return
 
-Exceptions:
+Exceptions: Explanation exceeds 20 characters or 3 words
 
-Tests:
+Tests:Can the users add a textual reason when adding mood?
+
 
 ## US 02.02.01 and US 02.03.01
 #### As a participant, I want to express the reason why for a mood event using a photograph.
@@ -231,9 +233,9 @@ General Flow:
 1. Pick Picture
 1. Save and return
 
-Exceptions: image is not under 65536 bytes
+Exceptions: Image is not under 65536 bytes
 
-Tests:
+Tests: Can the users add a picture as their reason for their mood?
 
 ## US 02.04.01
 #### As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
@@ -259,7 +261,7 @@ General Flow:
 
 Exceptions:
 
-Tests:
+Tests: Can the users add a social situation as the reason for their mood?
 
 ## Profile
 ## US 03.01.01
@@ -285,9 +287,9 @@ General Flow:
 1. If not show “This user is available”
 1. Finish Signing Up
 
-Exceptions:
+Exceptions: Username already taken
 
-Tests:
+Tests: Can the app save user's’ profile and show it when users are trying sign up
 
 
 ## Mood History
@@ -311,9 +313,9 @@ General Flow:
 1. Choose the User Profile
 1. Mood history is shown in sorted order
 
-Exceptions:
+Exceptions: No mood events exist
 
-Tests:
+Tests: Can the app shows previous mood as a list in reverse chronological order.
 
 ## US 04.02.01
 As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.
@@ -337,9 +339,9 @@ General Flow:
 1. Participant chooses time frames from a pop-up wheel
 1. Participant his search button
 
-Exceptions:
+Exceptions: No mood events exist
 
-Tests:
+Tests: Does the app shows most recent week’s mood event when users filter the mood history?
 
 ## US 04.03.01
 #### As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
@@ -363,9 +365,9 @@ General Flow:
 1. Choose emo state
 1. A list of Mood is shown with the state
 
-Exceptions:
+Exceptions: No mood event exists
 
-Tests:
+Tests: Can the users filter their moods with specific Emo states?
 
 ## US 04.04.01
 #### As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
@@ -389,9 +391,9 @@ General Flow:
 1. Enter words to find in Reason text box
 1. Choose Search
 
-Exceptions:
+Exceptions: No mood event exists
 
-Tests:
+Tests: Does the filtered mood list contain the correct mood events?
 
 ## Mood Following and Sharing
 ## US 05.01.01
@@ -416,7 +418,7 @@ General Flow:
 
 Exceptions:
 
-Tests:
+Tests: Did the other participant receive a follow request?
 
 
 ## US 05.02.01
@@ -441,7 +443,7 @@ General Flow:
 
 Exceptions:
 
-Tests:
+Tests: Upon granting permission, is the other participant able to follow the current participants mood event?
 
 ## US 05.03.01
 #### As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
@@ -463,9 +465,9 @@ General Flow:
 1. Participant clicks the filter button
 1. List is filtered by the requested parameters
 
-Exceptions:
+Exceptions: No followed participants
 
-Tests:
+Tests: Does the filtered mood list contain the correct mood events?
 
 ## US 05.04.01
 ### As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week.
@@ -487,9 +489,9 @@ General Flow:
 1. Participant clicks the filter button
 1. List is filtered by the requested parameters
 
-Exceptions:
+Exceptions: No mood events exist
 
-Tests:
+Tests: Does the filtered mood list contain the correct mood events?
 
 ## US 05.05.01
 ### As a participant, I want to filter my mood following list to show only mood events with a particular emotional state.
@@ -512,9 +514,9 @@ General Flow:
 1. Choose The Emo state
 1. Search
 
-Exceptions:
+Exceptions: No mood events exist
 
-Tests:
+Tests: Does the filtered mood list contain the correct mood events?
 
 ## US 05.06.01
 ### As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.
@@ -537,9 +539,9 @@ General Flow:
 1. Enter words to search in Reason text box
 1. Search
 
-Exceptions:
+Exceptions: No mood events exist
 
-Tests:
+Tests: Does the filtered mood list contain the correct mood events?
 
 ## Geolocation and Maps
 
@@ -565,9 +567,9 @@ General Flow:
 1. Choose Location
 1. Post the Mood
 
-Exceptions:
+Exceptions: Location cannot be found (GPS?)
 
-Tests:
+Tests:Is the location the participants current location?
 
 ## US 06.02.01
 ### As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).
@@ -590,9 +592,10 @@ General Flow:
 1. Choose ‘my history’ option
 1. Map is shown with mood events from mood history list
 
-Exceptions:
+Exceptions: No mood events exist with mapping
 
-Tests:
+Tests: Does the map contain all mood events from the filtered mood history list?
+       Doe the map contain mood events not from the filtered mood history list?
 
 ## US 06.03.01
 ### As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).
@@ -616,9 +619,11 @@ General Flow:
 1. Map is shown with mood event from following list
 1. Return 
 
-Exceptions:
+Exceptions: No mood events exist with mapping
 
-Tests:
+Tests:Does the map contain all mood events from the filtered mood following list?
+      Doe the map contain mood events not from the filtered mood following list?
+
 
 ## US 06.04.01
 
@@ -642,9 +647,10 @@ General Flow:
 1. Set furthest distance of moods to show
 1. Map is shown with mood event recently added within filtered distance
 
-Exceptions:
+Exceptions: No mood events exist with mapping
 
-Tests:
+Tests: Do the mood events have a location?
+       Is the location 5km of our current location?
 
 ## Offline Behavior
 
@@ -670,6 +676,8 @@ General Flow:
 1. User connects to internet
 1. Changes synchronized
 
-Exceptions:
+Exceptions: ElasticSearch cannot save
+            ElasticSearch cannot load
 
-Tests:
+
+Tests: When online, were the changes synchronized?
