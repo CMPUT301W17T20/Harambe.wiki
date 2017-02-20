@@ -89,23 +89,23 @@ Use case name: SimilarEmote
 
 Participants(s): participant
 
-Goal: an Emo state stay identical in every view
+Goal: an emotional state stay identical in every view
 
 Trigger: switch view
 
-Precondition: Emo state exists
+Precondition: emotional state exists
 
-Postcondition: After switching views, the emo state doesn’t change
+Postcondition: After switching views, the emotional state doesn’t change
 
 General Flow:
 
-1. View some Mood with Emo state
+1. View some Mood with emotional state
 1. Switch view
-1. Emo state remain unchanged
+1. Emotional state remain unchanged
 
-Exceptions: Moods view are not showen with identical colors 
+Exceptions: Moods view are not shown with identical colors 
 
-Tests: Can the users make Emo state be identical？
+Tests: Can the users make emotional state be identical？
  
 
 ### US 01.04.01
@@ -366,12 +366,12 @@ General Flow:
 
 1. Go to their mood history
 1. Choose Filter
-1. Choose emo state
+1. Choose emotional state
 1. A list of Mood is shown with the state
 
 Exceptions: No mood event exists
 
-Tests: Can the users filter their moods with specific Emo states?
+Tests: Can the users filter their moods with specific emotional states?
 
 ## US 04.04.01
 #### As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
@@ -515,7 +515,7 @@ Postcondition: List of moods are now filtered by that particular emotional state
 General Flow:
 
 1. Choose filter
-1. Choose The Emo state
+1. Choose The emotional state
 1. Search
 
 Exceptions: No mood events exist
@@ -637,7 +637,7 @@ Use case name:  showMoodByMap
 
 Participants(s): participant
 
-Goal: Show Mood event that is recently posted and within 5km of current location by their posters (and their emo state if available) on map
+Goal: Show Mood event that is recently posted and within 5km of current location by their posters (and their emotional state if available) on map
 
 Trigger: Add location distance as a filter
 
