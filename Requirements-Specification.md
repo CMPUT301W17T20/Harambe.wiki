@@ -72,8 +72,8 @@ Postcondition: emotional state added to Mood
 General Flow: 
 
 1. Choose add Mood
-1. Choose add Emo state
-1. Choose Emo state
+1. Choose add Emotional state
+1. Choose Emotional state
 1. Post Mood
 
 Exceptions: No emotional state chosen
