@@ -21,7 +21,7 @@ Our UI is referenced off the Android Clock App and how the UI is laid out to swi
 
 # Uses Cases:
 
-### US 01.01.01
+### Use case 1 - US 01.01.01
 
 #### As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
 
@@ -38,7 +38,7 @@ Exceptions| Cannot add mood due to missing| emotional state.
 Tests| Can the users add moods to their mood history?
 
 
-### US 01.02.01
+### Use case 2 - US 01.02.01
 #### As a participant, I want the emotional states to include at least| anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.  
 
 Requirements| Content
@@ -54,7 +54,7 @@ Exceptions| No emotional state chosen
 Tests| Can the users choose emotional states and include Mood when adding Mood?
 
 
-### US 01.03.01
+### Use case 3 - US 01.03.01
 #### As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
 
 Requirements| Content
@@ -70,7 +70,7 @@ Exceptions| Moods view are not shown with identical colors
 Tests| Can the users make emotional state be identical？
  
 
-### US 01.04.01
+### Use case 4 - US 01.04.01
 #### As a participant, I want to view a given mood event and all its available details.
 
 Requirements| Content
@@ -87,7 +87,7 @@ Tests| Can the users view a mood’s details?
 
 
 
-## US 01.05.01
+## Use case 5 - US 01.05.01
 #### As a participant, I want to edit the details of a given mood event of mine.
 
 Requirements| Content
@@ -103,7 +103,7 @@ Exceptions| Edited moods can not be saved
 Tests| Can the users edit mood’s details and save it?
 
 
-## US 01.06.01
+## Use case 6 - US 01.06.01
 #### As a participant, I want to delete a given mood event of mine.
 
 Requirements| Content
@@ -116,9 +116,9 @@ Precondition| the mood event exists
 Postcondition| the mood event is deleted
 General Flow|1. Choose a Mood that is the participant's<br>1. Show detail of the mood<br>1. Choose delete<br>1. Return
 Exceptions| Moods cannot be removed from history list
-Tests:Can the users choose a previous mood and delete it?
+Tests|Can the users choose a previous mood and delete it?
 
-## US 02.01.01
+## Use case 7 - US 02.01.01
 #### As a participant, I want to express the reason why for a mood event using a brief textual explanation (no more than 20 characters or 3 words).
 
 Requirements| Content
@@ -131,9 +131,9 @@ Precondition| the mood event exists
 Postcondition| a textual reason for the mood is added
 General Flow|1. Choose Add Mood<br>1. Enter reasons in text box<br>1. Save and return
 Exceptions| Explanation exceeds 20 characters or 3 words
-Tests:Can the users add a textual reason when adding mood?
+Tests|Can the users add a textual reason when adding mood?
 
-## US 02.02.01 and US 02.03.01
+## Use case 8 - US 02.02.01 and US 02.03.01
 #### As a participant, I want to express the reason why for a mood event using a photograph.
 #### As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 
@@ -149,7 +149,7 @@ General Flow|1. Choose Add Mood<br>1. Choose Add picture<br>1. Pick Picture<br>1
 Exceptions| Image is not under 65536 bytes
 Tests| Can the users add a picture as their reason for their mood?
 
-## US 02.04.01
+## Use case 9 - US 02.04.01
 #### As a participant, I want to specify the social situation for a mood event to be one of| alone, with one other person, with two to several people, or with a crowd.
 
 Requirements| Content
@@ -165,7 +165,7 @@ Exceptions| No situaton added with picture
 Tests| Can the users add a social situation as the reason for their mood?
 
 ## Profile
-## US 03.01.01
+## Use case 10 - US 03.01.01
 #### As a user, I want a profile with a unique username.
 
 Requirements| Content
@@ -182,7 +182,7 @@ Tests| Can the app save user's’ profile and show it when users are trying sign
 
 
 ## Mood History
-## US 04.01.01
+## Use case 11 - US 04.01.01
 #### As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
 
 Requirements| Content
@@ -198,7 +198,7 @@ Exceptions| No mood events exist
 Tests| Can the app shows previous mood as a list in reverse chronological order.
 
 
-## US 04.02.01
+## Use case 12 - US 04.02.01
 As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.
 
 Requirements| Content
@@ -214,7 +214,7 @@ Exceptions| No mood events exist
 Tests| Does the app shows most recent week’s mood event when users filter the mood history?
 
 
-## US 04.03.01
+## Use case 13 - US 04.03.01
 #### As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
 
 Requirements| Content
@@ -229,7 +229,7 @@ General Flow|1. Go to their mood history<br>1. Choose Filter<br>1. Choose emotio
 Exceptions| No mood event exists
 Tests| Can the users filter their moods with specific emotional states?
 
-## US 04.04.01
+## Use case 14 - US 04.04.01
 #### As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
 
 Requirements| Content
@@ -245,7 +245,7 @@ Exceptions| No mood event exists
 Tests| Does the filtered mood list contain the correct mood events?
 
 ## Mood Following and Sharing
-## US 05.01.01
+## Use case 15 - US 05.01.01
 #### As a participant, I want to ask another participant to follow their most recent mood event.
 
 Requirements| Content
@@ -261,7 +261,7 @@ Exceptions|
 Tests| Did the other participant receive a follow request?
 
 
-## US 05.02.01
+## Use case 16 - US 05.02.01
 #### As a participant, I want to grant another participant permission to follow my most recent mood event.
 
 Requirements| Content
@@ -276,7 +276,7 @@ General Flow| 1. Notification or pop up to tell participant that another user wa
 Exceptions| 
 Tests| Upon granting permission, is the other participant able to follow the current participants mood event?
 
-## US 05.03.01
+## Use case 17 - US 05.03.01
 #### As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
 
 Requirements| Content
@@ -291,7 +291,7 @@ General Flow|1. Participant clicks the filter button<br>1. List is filtered by t
 Exceptions| No followed participants
 Tests| Does the filtered mood list contain the correct mood events?
 
-## US 05.04.01
+## Use case 18 - US 05.04.01
 ### As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week.
 
 Requirements| Content
@@ -306,7 +306,7 @@ General Flow|1. Participant clicks the filter button<br>1. List is filtered by t
 Exceptions| No mood events exist
 Tests| Does the filtered mood list contain the correct mood events?
 
-## US 05.05.01
+## Use case 19 - US 05.05.01
 ### As a participant, I want to filter my mood following list to show only mood events with a particular emotional state.
 
 Requirements| Content
@@ -321,7 +321,7 @@ General Flow| 1. Choose filter<br>1. Choose The emotional state<br>1. Search
 Exceptions| No mood events exist
 Tests| Does the filtered mood list contain the correct mood events?
 
-## US 05.06.01
+## Use case 20 - US 05.06.01
 ### As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.
 
 Requirements| Content
@@ -338,7 +338,7 @@ Tests| Does the filtered mood list contain the correct mood events?
 
 ## Geolocation and Maps
 
-## US 06.01.01
+## Use case 21 - US 06.01.01
 
 ### As a participant, I want to optionally attach my current location to a mood event.
 
@@ -352,10 +352,10 @@ Precondition| Mood event exists and have access to user's current location
 Postcondition| Current location attached to mood condition
 General Flow|1. Choose Add Mood<br>1. Choose Location<br>1. Post the Mood
 Exceptions| Location cannot be found (GPS?)
-Tests:Is the location the participants current location?
+Tests|Is the location the participants current location?
 
 
-## US 06.02.01
+## Use case 22 - US 06.02.01
 ### As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).
 
 Requirements| Content
@@ -370,7 +370,7 @@ General Flow|1. Choose Map<br>1. Choose ‘my history’ option<br>1. Map is sho
 Exceptions| No mood events exist with mapping
 Tests| Does the map contain all mood events from the filtered mood history list?<br>Does the map contain mood events not from the filtered mood history list?
 
-## US 06.03.01
+## Use case 23 - US 06.03.01
 ### As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).
 
 Requirements| Content
@@ -386,7 +386,7 @@ Exceptions| No mood events exist with mapping
 Tests| Does the map contain all mood events from the filtered mood following list?<br>Doe the map contain mood events not from the filtered mood following list?
 
 
-## US 06.04.01
+## Use case 24 - US 06.04.01
 
 ### As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.
 
@@ -404,7 +404,7 @@ Tests| Do the mood events have a location?<br>Is the location 5km of our current
 
 ## Offline Behavior
 
-## US 07.01.01
+## Use case 25 - US 07.01.01
 
 ### As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.
 
