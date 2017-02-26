@@ -25,6 +25,8 @@
 # External References:
 Android Clock App - https://play.google.com/store/apps/details?id=com.google.android.deskclock&hl=en
 
+Our UI is referenced off the Android Clock App and how the UI is laid out to switch between activities from one screen. For example, switching from history, followers and following from the main screen of the application. 
+
 # Uses Cases:
 
 ### US 01.01.01
