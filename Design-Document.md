@@ -18,5 +18,6 @@ View:
 * ViewOwnMood
 * EditMood
 * Social
+
 Controller:
 * DataController class has two methods, one that allows other classes to get a list of moods, and the other gets a list of users
