@@ -311,7 +311,7 @@ Tests| Does the filtered mood list contain the correct mood events?
 
 Requirements| Content
 ---|---
-Use Case Name| filterFollowByEmo
+Use Case Name| filterFollowByEmotion
 Participants(s)| participant
 Goal| To filter moods by a particular emotional state
 Trigger| Choose Filter and search
