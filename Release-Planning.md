@@ -8,9 +8,10 @@
 * Adding, viewing, editing, and deleting mood (includes adding reasons and emoticons) -  3rd Mar
 * Filters for Moods - 10th Mar
 * Display map containing moods from mood history - 10th Mar
+* Profile creation - 10th Mar
+
 
 ### By part 5 (April 3rd):
-* Profile creation - 17th Mar
 * Implement follower list - 17th Mar
 * Make sure follower list works with map - 24th Mar
 * Bug fixing - 2nd April
