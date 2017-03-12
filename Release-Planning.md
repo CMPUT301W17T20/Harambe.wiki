@@ -1,27 +1,28 @@
 ## Project Plan:
 ### By part 3 (27th Feb):
-* Design key attributes and methods for classes - 22th Feb
-* UML class diagrams - 22th Feb
-* Create unit tests - 24th Feb
+* Design key attributes and methods for classes - 22th Feb ✓
+* UML class diagrams - 22th Feb ✓
+* Create unit tests - 24th Feb ✓
 
 ### By part 4 (March 13th):
-* Adding, viewing, editing, and deleting mood (includes adding reasons and emoticons) -  3rd Mar
-* Social Tab Framework - 3rd Mar
-* Create and get all Controllers working - 3rd Mar
-* Update Mood and User Adapters - 3rd
-* Find Emoticons - 3rd
-* Update Unit Tests - 10 Mar
-* Get moods working with Elastic Search
-* Working Login Screen - 10rd Mar
-* Create Intent tests - 10 Mar
-* Profile creation - 10th Mar
-* Update UML and Storyboard - 10 Mar
+* Adding, viewing, editing, and deleting mood (includes adding reasons and emoticons) -  3rd Mar ✓
+* Social Tab Framework - 3rd Mar ✓
+* Create and get all Controllers working - 3rd Mar ✓
+* Update Mood and User Adapters - 3rd ✓
+* Find Emoticons - 3rd ✓
+* Update Unit Tests - 10 Mar ✓
+* Get moods working with Elastic Search - 10th Mar ✓
+* Working Login Screen - 10th Mar 
+* Create Intent tests - 10th Mar 
+* Users on Elastic Search - 10th Mar ✓
+* Update UML and Storyboard - 10 Mar 
 
 
 ### By part 5 (April 3rd):
+* Profile creation - 17th Mar 
 * Filters for Moods - 17th Mar
 * Display map containing moods from mood history - 17th Mar
-* Get Users working for Elastic Search - 17th Mar
+* Get Users working for Elastic Search - 17th Mar 
 * Social Tab Full Functionality - 17th Mar
 * Fully implement follower list - 17th Mar
 * Mood commenting - 24th Mar
