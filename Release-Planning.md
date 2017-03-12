@@ -23,8 +23,10 @@
 * Display map containing moods from mood history - 17th Mar
 * Get Users working for Elastic Search - 17th Mar
 * Social Tab Full Functionality - 17th Mar
-* Implement follower list - 17th Mar
+* Fully implement follower list - 17th Mar
+* Mood commenting - 24th Mar
 * Make sure follower list works with map - 24th Mar
+* Final UML update - 2nd April
 * Bug fixing - 2nd April
 
 
