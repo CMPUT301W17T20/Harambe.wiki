@@ -29,6 +29,10 @@
 * Final UML update - 2nd April
 * Bug fixing - 2nd April
 
+## Wow Factor/ Extra Functionality:
+* Commenting on other users moods
+* User privacy
+* User Blocking (MAYBE)
 
 ## **Use cases to be done by project part 4**
 
