@@ -6,12 +6,23 @@
 
 ### By part 4 (March 13th):
 * Adding, viewing, editing, and deleting mood (includes adding reasons and emoticons) -  3rd Mar
-* Filters for Moods - 10th Mar
-* Display map containing moods from mood history - 10th Mar
+* Social Tab Framework - 3rd Mar
+* Create and get all Controllers working - 3rd Mar
+* Update Mood and User Adapters - 3rd
+* Find Emoticons - 3rd
+* Update Unit Tests - 10 Mar
+* Get moods working with Elastic Search
+* Working Login Screen - 10rd Mar
+* Create Intent tests - 10 Mar
 * Profile creation - 10th Mar
+* Update UML and Storyboard - 10 Mar
 
 
 ### By part 5 (April 3rd):
+* Filters for Moods - 17th Mar
+* Display map containing moods from mood history - 17th Mar
+* Get Users working for Elastic Search - 17th Mar
+* Social Tab Full Functionality - 17th Mar
 * Implement follower list - 17th Mar
 * Make sure follower list works with map - 24th Mar
 * Bug fixing - 2nd April
