@@ -31,3 +31,11 @@
 ### MoodController:
 * https://www.youtube.com/watch?v=NZaXM67fxbs singleton design pattern Mar 06
 
+## Other Resources:
+### EmojiOne:
+* Who: EmojiOne team
+* What: Open Source Emoticon Library
+* When: MoodAdapter
+* Where: https://github.com/Ranks/emojione
+* Why: Needed emojis to be displayed along side mood events
+* License: https://creativecommons.org/licenses/by/4.0/
