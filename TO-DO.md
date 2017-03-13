@@ -7,6 +7,9 @@ Minor Tweeks outside of major release plan
 * Find out lag issue
 * Password?
 
+## View Moods
+* Make it look not awful
+
 ## Social Tab
 * Find out how to add checkboxes
 * Add submit buttons to each
