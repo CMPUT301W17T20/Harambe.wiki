@@ -13,7 +13,7 @@
 * Update Unit Tests - 10 Mar ✓
 * Get moods working with Elastic Search - 10th Mar ✓
 * Working Login Screen - 10th Mar ✓
-* Create Intent tests - 10th Mar ?
+* Create Intent tests - 10th Mar     # Unexpected Issue Encountered #
 * Users on Elastic Search - 10th Mar ✓
 * Update UML and Storyboard - 10 Mar ✓
 
@@ -37,7 +37,7 @@
 
 ## **Use cases to be done by project part 4**
 
-_Finish most that can be done offline_
+Build fragment framework and all UI/navigation elements along with loading and uploading data online
 
 **Moods**
 
@@ -69,10 +69,6 @@ US 02.01.01 AddTextReason
 
 > The participant can add a textual reason for their mood
 
-US 02.02.01 and US 02.03.01 AddPhotographReason 
-
-> The participant can add a picture as the reason for their mood (<65536 bytes)
-
 US 02.04.01 AddSocialSituation 
 
 > The participant can add a social situation as the reason for their mood
@@ -83,28 +79,33 @@ US 04.01.01 ViewMoodList
 
 > The participant can choose to view a list of their post mood updates sorted in reverse chronological order.
 
+**Profile**
+
+US 05.03.01 recentFollowedSorted
+
+> The participant can choose to view a list of post mood updates of followed users sorted in reverse chronological order.
+
+## **Use cases to be done by project part 5:**
+
+Finish temp functions of part 4 and fully implement maps and comment system
+
+**Moods**
+
+US 02.02.01 and US 02.03.01 AddPhotographReason 
+
+> The participant can add a picture as the reason for their mood (<65536 bytes)
+
+**Mood History**
+
 US 04.02.01 and US 04.03.01 and US 04.04.01 filterMoodList
 
 > Change display of mood list such that it only shows mood events in a certain time frame
-
-**Geolocation and Maps**
-
-US 06.01.01 addLocation
-
-> Add user’s current location attached to mood event
-
-US 06.02.01 seeMapHistory
-
-> To see a map that contains mood events, in the user’s mood history list, based on their location
 
 **Offline Behavior**
 
 US 07.01.01 UseOffline
 
 > Modification made to mood event offline will be sent online when connected to internet
-
-
-## **Use cases to be done by project part 5:**
 
 **Profile**
 
@@ -120,11 +121,7 @@ US 05.01.01 askPermission
 
 US 05.02.01 grantPermission
 
-> The user grans permission to follow most recent mood trigger to other user
-
-US 05.03.01 recentFollowedSorted
-
-> The participant can choose to view a list of post mood updates of followed users sorted in reverse chronological order.
+> The user grants permission to follow most recent mood trigger to other user
 
 US 05.04.01 recentWeekList
 
@@ -140,6 +137,14 @@ US 05.06.01 filterFollowByReason
 
 **Geolocation and Maps**
 
+US 06.01.01 addLocation
+
+> Add user’s current location attached to mood event
+
+US 06.02.01 seeMapHistory
+
+> To see a map that contains mood events, in the user’s mood history list, based on their location
+
 US 06.03.01 SeeMapFollowing
 
 > Show a map that contains mood events, in the user's mood following list, based on their location
@@ -147,3 +152,4 @@ US 06.03.01 SeeMapFollowing
 US 06.04.01 showMoodByMap
 
 > Show mood event that is recently posted and within 5km of current location by their posters on map
+
