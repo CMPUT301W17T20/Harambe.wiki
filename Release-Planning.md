@@ -12,10 +12,10 @@
 * Find Emoticons - 3rd ✓
 * Update Unit Tests - 10 Mar ✓
 * Get moods working with Elastic Search - 10th Mar ✓
-* Working Login Screen - 10th Mar 
-* Create Intent tests - 10th Mar 
+* Working Login Screen - 10th Mar ✓
+* Create Intent tests - 10th Mar ?
 * Users on Elastic Search - 10th Mar ✓
-* Update UML and Storyboard - 10 Mar 
+* Update UML and Storyboard - 10 Mar ✓
 
 
 ### By part 5 (April 3rd):
