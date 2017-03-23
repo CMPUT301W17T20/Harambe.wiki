@@ -19,13 +19,14 @@
 
 
 ### By part 5 (April 3rd):
-* Profile creation - 17th Mar 
-* Filters for Moods - 17th Mar
+* Profile creation - 17th Mar ✓
+* Filters for Moods - 17th Mar 
+* Background colours - 17th Mar ✓
 * Display map containing moods from mood history - 17th Mar
 * Get Users working for Elastic Search - 17th Mar 
-* Social Tab Full Functionality - 17th Mar
-* Fully implement follower list - 17th Mar
-* Mood commenting - 24th Mar
+* Social Tab Full Functionality - 17th Mar 
+* Fully implement follower list - 17th Mar 
+* Mood commenting - 24th Mar 
 * Make sure follower list works with map - 24th Mar
 * Final UML update - 2nd April
 * Bug fixing - 2nd April
