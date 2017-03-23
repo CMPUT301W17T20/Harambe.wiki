@@ -8,17 +8,17 @@ Minor Tweeks outside of major release plan
 * Password?
 
 ## View Moods
-* Make it look not awful
+* Make it look not awful ✓
 
 ## Social Tab
 * Find out how to add checkboxes
-* Add submit buttons to each
-* Implement user search
+* Add submit buttons to each 
+* Implement user search 
 
 ## View Moods
 * Move Filter button off of popup menu
-* Fix alignment
-* Make button look better
+* Fix alignment 
+* Make button look better 
 
 ## Elastic Search
 * Make string generator since writing them sucks
