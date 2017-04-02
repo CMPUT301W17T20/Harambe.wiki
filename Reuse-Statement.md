@@ -29,7 +29,13 @@
 * https://github.com/joshua2ua/lonelyTwitter
 
 ### MoodController:
-* https://www.youtube.com/watch?v=NZaXM67fxbs singleton design pattern Mar 06
+* https://www.youtube.com/watch?v=NZaXM67fxbs 
+ Singleton design pattern Mar 06
+
+### SocialUserSearch and SocialRequestList
+*  http://theopentutorials.com/tutorials/android/listview/android-multiple-selection-listview/
+ Select multiple items in a listview (code may be unnecessary)
+
 
 ## Other Resources:
 ### EmojiOne:
