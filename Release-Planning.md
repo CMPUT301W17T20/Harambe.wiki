@@ -23,18 +23,16 @@
 * Filters for Moods - 17th Mar 
 * Background colours - 17th Mar ✓
 * Display map containing moods from mood history - 17th Mar
-* Get Users working for Elastic Search - 17th Mar 
-* Social Tab Full Functionality - 17th Mar 
-* Fully implement follower list - 17th Mar 
-* Mood commenting - 24th Mar 
+* Get Users working for Elastic Search - 17th Mar ✓
+* Social Tab Full Functionality - 17th Mar ✓
+* Fully implement follower list - 17th Mar ✓
+* Mood commenting - 24th Mar ✓
 * Make sure follower list works with map - 24th Mar
-* Final UML update - 2nd April
-* Bug fixing - 2nd April
+* Final UML update - 2nd April 
+* Bug fixing - 2nd April 
 
 ## Wow Factor/ Extra Functionality:
 * Commenting on other users moods
-* User privacy
-* User Blocking (MAYBE)
 
 ## **Use cases to be done by project part 4**
 
