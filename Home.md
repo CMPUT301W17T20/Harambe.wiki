@@ -1,5 +1,6 @@
-Welcome to the Harambe wiki!
-
+![Moodly Logo](https://raw.githubusercontent.com/CMPUT301W17T20/Harambe/master/doc/images/Moodly_logo.png)<br>
+Welcome to the Moodly App Wiki Page.<p>
+[![Alt text](https://img.youtube.com/vi/AJIStvSs5rk/0.jpg)](https://www.youtube.com/embed/AJIStvSs5rk)
 
 
 ## License
