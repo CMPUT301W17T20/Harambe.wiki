@@ -13,7 +13,7 @@
 * Update Unit Tests - 10 Mar ✓
 * Get moods working with Elastic Search - 10th Mar ✓
 * Working Login Screen - 10th Mar ✓
-* Create Intent tests - 10th Mar     # Unexpected Issue Encountered #
+* Create Intent tests - 10th Mar ✓
 * Users on Elastic Search - 10th Mar ✓
 * Update UML and Storyboard - 10 Mar ✓
 
@@ -22,13 +22,13 @@
 * Profile creation - 17th Mar ✓
 * Filters for Moods - 17th Mar 
 * Background colours - 17th Mar ✓
-* Display map containing moods from mood history - 17th Mar
+* Display map containing moods from mood history - 17th Mar ✓
 * Get Users working for Elastic Search - 17th Mar ✓
 * Social Tab Full Functionality - 17th Mar ✓
 * Fully implement follower list - 17th Mar ✓
 * Mood commenting - 24th Mar ✓
-* Make sure follower list works with map - 24th Mar
-* Final UML update - 2nd April 
+* Make sure follower list works with map - 24th Mar ✓
+* Final UML update - 2nd April ✓
 * Bug fixing - 2nd April 
 
 ## Wow Factor/ Extra Functionality:
