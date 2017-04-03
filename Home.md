@@ -1,6 +1,6 @@
 ## Welcome to the Moodly App Wiki Page
 ![Moodly Logo](https://raw.githubusercontent.com/CMPUT301W17T20/Harambe/master/doc/images/Moodly_logo.png)<br>
-[![Alt text](https://img.youtube.com/vi/AJIStvSs5rk/0.jpg)](https://youtu.be/AJIStvSs5rk)
+[![Alt text](https://img.youtube.com/vi/fRBqoX2m1uM/0.jpg)](https://youtu.be/fRBqoX2m1uM)
 
 
 ## License
