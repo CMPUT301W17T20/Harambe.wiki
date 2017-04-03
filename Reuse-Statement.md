@@ -29,13 +29,24 @@
 * https://github.com/joshua2ua/lonelyTwitter
 
 ### MoodController:
-* https://www.youtube.com/watch?v=NZaXM67fxbs 
+* https://www.youtube.com/watch?v=NZaXM67fxbs  
  Singleton design pattern Mar 06
 
 ### SocialUserSearch and SocialRequestList
-*  http://theopentutorials.com/tutorials/android/listview/android-multiple-selection-listview/
- Select multiple items in a listview (code may be unnecessary)
+*  http://theopentutorials.com/tutorials/android/listview/android-multiple-selection-listview/  
+Select multiple items in a listview (code may be unnecessary)
 
+### SocialBase and ViewMoodList
+*  http://stackoverflow.com/questions/4597690/android-timer-how  
+Create a real-time timer to update things
+
+### TabHistory
+*  http://www.learn-android-easily.com/2013/01/adding-check-boxes-in-dialog.html  
+Create a pop-up checkbox selection window
+
+### SeeMap
+*  https://developers.google.com/maps/documentation/android-api/start  
+Google Maps integration/ functionality
 
 ## Other Resources:
 ### EmojiOne:
