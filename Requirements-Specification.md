@@ -98,7 +98,7 @@ Goal| the participant can edit mood details
 Trigger| the participant selects a mood event in their mood history and chooses to edit
 Precondition| the mood event exists
 Postcondition| the mood is edited with new details
-General Flow|1. Choose a Mood that belong to that participant<br>1. Show details of that Mood<br>1. Choose the option to modify the Mood<br>1. Save and return
+General Flow|1. Choose a Mood that belong to that participant<br>2. Show details of that Mood<br>3. Choose the option to modify the Mood<br>4. Save and return
 Exceptions| Edited moods can not be saved
 Tests| Can the users edit mood’s details and save it?
 
@@ -176,7 +176,7 @@ Goal| the participant can create a profile
 Trigger| participant chooses create a profile from the main screen
 Precondition| the chosen username is unique
 Postcondition| a profile is created
-General Flow|1. On sign in screen, choose Sign Up<br>2. Enter User name<br>3. If User name is taken, show “This user already exist”<br>1. If not show “This user is available”<br>1. Finish Signing Up
+General Flow|1. On sign in screen, choose Sign Up<br>2. Enter User name<br>3. If User name is taken, show “This user already exist”<br>4. If not show “This user is available”<br>5. Finish Signing Up
 Exceptions| Username already taken
 Tests| Can the app save user's’ profile and show it when users are trying sign up
 
@@ -209,7 +209,7 @@ Goal| change display of mood list such that it only shows mood events in a certa
 Trigger| user views mood list and chooses to filter the results
 Precondition| the users knows by which filter they want to sort the mood list
 Postcondition| the displayed mood list is changed to show only moods in a certain time frame
-General Flow|1. Participant goes to view their mood history<br>2. Participant hits the filter button<br>3. Participant chooses time frames from a pop-up wheel<br>1. Participant his search button
+General Flow|1. Participant goes to view their mood history<br>2. Participant hits the filter button<br>3. Participant chooses time frames from a pop-up wheel<br>4. Participant his search button
 Exceptions| No mood events exist
 Tests| Does the app shows most recent week’s mood event when users filter the mood history?
 
@@ -253,11 +253,11 @@ Requirements| Content
 Use Case Name| askPermission
 Participants(s)| participant
 Goal| To ask another user to follow their most recent mood event
-Trigger| 
-Precondition| Participant has another participant's mood event
-Postcondition| Participant successfully follows another participant's mood event
-General Flow|1. Participant chooses another participant’s mood event<br>2. Pop-up to send request to the other participant to allow permission<br>3. Participant is notified when a choice is made.
-Exceptions| 
+Trigger| Participant searches for user and requests to follow
+Precondition| User exists for participant to follow
+Postcondition| Participant successfully follows another user
+General Flow|1. Participant chooses another user to follow<br>2. Partivipant makes request to other user<br>3. Participant is allowed to view the other users moods if granted permission.
+Exceptions| Participant is already following the user
 Tests| Did the other participant receive a follow request?
 
 
@@ -272,7 +272,7 @@ Goal| To grant another participant permission to follow most recent mood event
 Trigger| 
 Precondition| Another participant asks for permission 
 Postcondition| Participant can now follow your mood event
-General Flow| 1. Notification or pop up to tell participant that another user wants permission for a particular mood event<br>2. Participant can choose yes or no to allow the participant to follow<br>3. Requesting participant is notified if they have permission or not.
+General Flow| 1. Notification or pop up to tell participant that another user wants permission for a particular mood event<br>2. Participant can choose to allow the participant to follow<br>3. Requesting participant is notified if they have permission or not.
 Exceptions| 
 Tests| Upon granting permission, is the other participant able to follow the current participants mood event?
 
@@ -284,9 +284,9 @@ Requirements| Content
 Use Case Name| recentFollowedSorted
 Participants(s)| Participant
 Goal| To view a list of most recent mood events of the participants that they are following, sorted by date and time, in reverse chronological order
-Trigger| 
-Precondition| 
-Postcondition| Participant can now view a list of mod recent modd events of the participants that they are following, sorted by date and time, in reverse chronological order.
+Trigger| Default behavior when viewing moods
+Precondition| There are moods to view
+Postcondition| Participant can now view a list of mod recent mood events of the participants that they are following, sorted by date and time, in reverse chronological order.
 General Flow|1. Participant clicks the filter button<br>2. List is filtered by the requested parameters
 Exceptions| No followed participants
 Tests| Does the filtered mood list contain the correct mood events?
@@ -299,7 +299,7 @@ Requirements| Content
 Use Case Name| recentWeekList
 Participants(s)| Participant
 Goal| To filter mood list to show moods that happened in the most recent week
-Trigger| 
+Trigger| Participant chooses to filter moods
 Precondition| Participant has a list of moods 
 Postcondition| List of moods are now filtered by those that happened in the most recent week
 General Flow|1. Participant clicks the filter button<br>2. List is filtered by the requested parameters
@@ -332,7 +332,7 @@ Goal| User filters mood list to show matches from a certain word
 Trigger| Choose Filter, enter reason and search
 Precondition| Following list exist
 Postcondition| A list that satisfy the search is returned
-General Flow|1. Choose Filter<br>2. Enter words to search in Reason text box<br>3. Search
+General Flow|1. Choose Filter<br>2. Enter word to search in reason text box<br>3. Search
 Exceptions| No mood events exist
 Tests| Does the filtered mood list contain the correct mood events?
 
@@ -364,7 +364,7 @@ Use Case Name| seeMapHistory
 Participants(s)| participant
 Goal| To see a map that contains mood events, in the user’s mood history list, based on their location
 Trigger| User opens map and chooses to show moods from mood history list
-Precondition| 
+Precondition| User has moods with geolocation
 Postcondition| Map containing mood events from mood history list at their respective locations are shown
 General Flow|1. Choose Map<br>2. Choose ‘my history’ option<br>3. Map is shown with mood events from mood history list
 Exceptions| No mood events exist with mapping
@@ -381,7 +381,7 @@ Goal| To show a map that contains mood events, in the user’s mood following li
 Trigger| User opens maps and chooses to show moods from mood following list
 Precondition| Want to see the map of Mood
 Postcondition| Map containing mood events from mood following list at their respective locations are shown
-General Flow| 1. Choose Map<br>2. Choose ‘following’ option<br>3. Map is shown with mood event from following list<br>4. Return 
+General Flow| 1. Choose Map<br>2. Choose ‘following’ option<br>3. Map is shown with mood event from following list
 Exceptions| No mood events exist with mapping
 Tests| Does the map contain all mood events from the filtered mood following list?<br>Doe the map contain mood events not from the filtered mood following list?
 
@@ -396,7 +396,7 @@ Use Case Name|  showMoodByMap
 Participants(s)| participant
 Goal| Show Mood event that is recently posted and within 5km of current location by their posters (and their emotional state if available) on map
 Trigger| Add location distance as a filter
-Precondition| 1
+Precondition| There are moods to filter
 Postcondition| Map is shown with Moods satisfy the requirements
 General Flow|1. Choose filter<br>2. Set furthest distance of moods to show<br>3. Map is shown with mood event recently added within filtered distance
 Exceptions| No mood events exist with mapping
