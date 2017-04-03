@@ -36,15 +36,17 @@
 *  http://theopentutorials.com/tutorials/android/listview/android-multiple-selection-listview/  
 Select multiple items in a listview (code may be unnecessary)
 
-### SocialBase and ViewMoodList
+### SocialBase and MoodBase
 *  http://stackoverflow.com/questions/4597690/android-timer-how  
 Create a real-time timer to update things
+* http://stackoverflow.com/questions/5474089/how-to-check-currently-internet-connection-is-available-or-not-in-android
+Checking connection to network
 
-### TabHistory
+### MoodHistoryList and MoodFollowingList
 *  http://www.learn-android-easily.com/2013/01/adding-check-boxes-in-dialog.html  
 Create a pop-up checkbox selection window
 
-### SeeMap
+### MapEditLocation
 *  https://developers.google.com/maps/documentation/android-api/start  
 Google Maps integration/ functionality
 
