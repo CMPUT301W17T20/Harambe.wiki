@@ -32,7 +32,7 @@
 * Bug fixing - 2nd April 
 
 ## Wow Factor/ Extra Functionality:
-* Commenting on other users moods
+* Commenting on other users moods ✓
 
 ## **Use cases to be done by project part 4**
 
