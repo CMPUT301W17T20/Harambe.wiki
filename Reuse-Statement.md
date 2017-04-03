@@ -48,6 +48,10 @@ Create a pop-up checkbox selection window
 *  https://developers.google.com/maps/documentation/android-api/start  
 Google Maps integration/ functionality
 
+### ViewMood
+*  http://stackoverflow.com/questions/477572/strange-out-of-memory-issue-while-loading-an-image-to-a-bitmap-object/  
+Image Compression
+
 ## Other Resources:
 ### EmojiOne:
 * Who: EmojiOne team
