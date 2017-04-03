@@ -114,7 +114,7 @@ Goal| the participant can delete mood events
 Trigger| the participant selects a mood event in their mood history and chooses to delete
 Precondition| the mood event exists
 Postcondition| the mood event is deleted
-General Flow|1. Choose a Mood that is the participant's<br>1. Show detail of the mood<br>1. Choose delete<br>1. Return
+General Flow|1. Choose a Mood that is the participant's<br>2. Show detail of the mood<br>3. Choose delete<br>4. Return
 Exceptions| Moods cannot be removed from history list
 Tests|Can the users choose a previous mood and delete it?
 
@@ -129,7 +129,7 @@ Goal| the participant can add a textual reason for their mood
 Trigger| participant edits their mood and chooses to add a textual reason
 Precondition| the mood event exists
 Postcondition| a textual reason for the mood is added
-General Flow|1. Choose Add Mood<br>1. Enter reasons in text box<br>1. Save and return
+General Flow|1. Choose Add Mood<br>2. Enter reasons in text box<br>3. Save and return
 Exceptions| Explanation exceeds 20 characters or 3 words
 Tests|Can the users add a textual reason when adding mood?
 
@@ -145,7 +145,7 @@ Goal| the participant can add a picture as the reason for their mood
 Trigger| participant edits their mood and chooses to add a photographic reason
 Precondition| the mood event exists
 Postcondition| a photographic reason for the mood is added
-General Flow|1. Choose Add Mood<br>1. Choose Add picture<br>1. Pick Picture<br>1. Save and return
+General Flow|1. Choose Add Mood<br>2. Choose Add picture<br>3. Pick Picture<br>4. Save and return
 Exceptions| Image is not under 65536 bytes
 Tests| Can the users add a picture as their reason for their mood?
 
@@ -160,7 +160,7 @@ Goal| the participant can add a picture as the reason for their mood
 Trigger| participant edits their mood and chooses to add a social situation for their mood
 Precondition| the mood event exists
 Postcondition| a social situation for the mood is added
-General Flow|1. Choose add Mood<br>1. Choose social situation<br>1. Choose a situation<br>1. Save and return
+General Flow|1. Choose add Mood<br>2. Choose social situation<br>3. Choose a situation<br>4. Save and return
 Exceptions| No situaton added with picture
 Tests| Can the users add a social situation as the reason for their mood?
 
@@ -176,7 +176,7 @@ Goal| the participant can create a profile
 Trigger| participant chooses create a profile from the main screen
 Precondition| the chosen username is unique
 Postcondition| a profile is created
-General Flow|1. On sign in screen, choose Sign Up<br>1. Enter User name<br>1. If User name is taken, show “This user already exist”<br>1. If not show “This user is available”<br>1. Finish Signing Up
+General Flow|1. On sign in screen, choose Sign Up<br>2. Enter User name<br>3. If User name is taken, show “This user already exist”<br>1. If not show “This user is available”<br>1. Finish Signing Up
 Exceptions| Username already taken
 Tests| Can the app save user's’ profile and show it when users are trying sign up
 
@@ -193,7 +193,7 @@ Goal| the participant can choose to view a list of post mood updates sorted in r
 Trigger| users goes to mood history
 Precondition| at least one mood exists
 Postcondition| past moods are displayed in a list
-General Flow|1. Choose the User Profile<br>1. Mood history is shown in sorted order
+General Flow|1. Choose the User Profile<br>2. Mood history is shown in sorted order
 Exceptions| No mood events exist
 Tests| Can the app shows previous mood as a list in reverse chronological order.
 
@@ -209,7 +209,7 @@ Goal| change display of mood list such that it only shows mood events in a certa
 Trigger| user views mood list and chooses to filter the results
 Precondition| the users knows by which filter they want to sort the mood list
 Postcondition| the displayed mood list is changed to show only moods in a certain time frame
-General Flow|1. Participant goes to view their mood history<br>1. Participant hits the filter button<br>1. Participant chooses time frames from a pop-up wheel<br>1. Participant his search button
+General Flow|1. Participant goes to view their mood history<br>2. Participant hits the filter button<br>3. Participant chooses time frames from a pop-up wheel<br>1. Participant his search button
 Exceptions| No mood events exist
 Tests| Does the app shows most recent week’s mood event when users filter the mood history?
 
@@ -225,7 +225,7 @@ Goal| filter the list such that only moods if a certain emotional state are disp
 Trigger| user views mood history and chooses to filter result by emotional state
 Precondition| user knows what emotional state they wish to search by
 Postcondition| mood list displays only moods with a particular emotional state
-General Flow|1. Go to their mood history<br>1. Choose Filter<br>1. Choose emotional state<br>1. A list of Mood is shown with the state
+General Flow|1. Go to their mood history<br>2. Choose Filter<br>3. Choose emotional state<br>4. A list of Mood is shown with the state
 Exceptions| No mood event exists
 Tests| Can the users filter their moods with specific emotional states?
 
@@ -240,7 +240,7 @@ Goal| change displayed mood history list such that only moods with reasons that 
 Trigger| user views mood history and chooses to sort by a given word
 Precondition| user knows which word they wish to filter by
 Postcondition| displayed mood list is changed such that only moods that gave reasons containing the search text are shown.
-General Flow|1. Go to their mood history<br>1. Choose filter<br>1. Enter words to find in Reason text box<br>1. Choose Search
+General Flow|1. Go to their mood history<br>2. Choose filter<br>3. Enter words to find in Reason text box<br>4. Choose Search
 Exceptions| No mood event exists
 Tests| Does the filtered mood list contain the correct mood events?
 
@@ -256,7 +256,7 @@ Goal| To ask another user to follow their most recent mood event
 Trigger| 
 Precondition| Participant has another participant's mood event
 Postcondition| Participant successfully follows another participant's mood event
-General Flow|1. Participant chooses another participant’s mood event<br>1. Pop-up to send request to the other participant to allow permission<br>1. Participant is notified when a choice is made.
+General Flow|1. Participant chooses another participant’s mood event<br>2. Pop-up to send request to the other participant to allow permission<br>3. Participant is notified when a choice is made.
 Exceptions| 
 Tests| Did the other participant receive a follow request?
 
@@ -272,7 +272,7 @@ Goal| To grant another participant permission to follow most recent mood event
 Trigger| 
 Precondition| Another participant asks for permission 
 Postcondition| Participant can now follow your mood event
-General Flow| 1. Notification or pop up to tell participant that another user wants permission for a particular mood event<br>1. Participant can choose yes or no to allow the participant to follow<br>1. Requesting participant is notified if they have permission or not.
+General Flow| 1. Notification or pop up to tell participant that another user wants permission for a particular mood event<br>2. Participant can choose yes or no to allow the participant to follow<br>3. Requesting participant is notified if they have permission or not.
 Exceptions| 
 Tests| Upon granting permission, is the other participant able to follow the current participants mood event?
 
@@ -287,7 +287,7 @@ Goal| To view a list of most recent mood events of the participants that they ar
 Trigger| 
 Precondition| 
 Postcondition| Participant can now view a list of mod recent modd events of the participants that they are following, sorted by date and time, in reverse chronological order.
-General Flow|1. Participant clicks the filter button<br>1. List is filtered by the requested parameters
+General Flow|1. Participant clicks the filter button<br>2. List is filtered by the requested parameters
 Exceptions| No followed participants
 Tests| Does the filtered mood list contain the correct mood events?
 
@@ -302,7 +302,7 @@ Goal| To filter mood list to show moods that happened in the most recent week
 Trigger| 
 Precondition| Participant has a list of moods 
 Postcondition| List of moods are now filtered by those that happened in the most recent week
-General Flow|1. Participant clicks the filter button<br>1. List is filtered by the requested parameters
+General Flow|1. Participant clicks the filter button<br>2. List is filtered by the requested parameters
 Exceptions| No mood events exist
 Tests| Does the filtered mood list contain the correct mood events?
 
@@ -317,7 +317,7 @@ Goal| To filter moods by a particular emotional state
 Trigger| Choose Filter and search
 Precondition| There is a following list
 Postcondition| List of moods are now filtered by that particular emotional state
-General Flow| 1. Choose filter<br>1. Choose The emotional state<br>1. Search
+General Flow| 1. Choose filter<br>2. Choose The emotional state<br>3. Search
 Exceptions| No mood events exist
 Tests| Does the filtered mood list contain the correct mood events?
 
@@ -332,7 +332,7 @@ Goal| User filters mood list to show matches from a certain word
 Trigger| Choose Filter, enter reason and search
 Precondition| Following list exist
 Postcondition| A list that satisfy the search is returned
-General Flow|1. Choose Filter<br>1. Enter words to search in Reason text box<br>1. Search
+General Flow|1. Choose Filter<br>2. Enter words to search in Reason text box<br>3. Search
 Exceptions| No mood events exist
 Tests| Does the filtered mood list contain the correct mood events?
 
@@ -350,7 +350,7 @@ Goal| Add user’s current location attached to mood event
 Trigger| User selects option to attach current location
 Precondition| Mood event exists and have access to user's current location
 Postcondition| Current location attached to mood condition
-General Flow|1. Choose Add Mood<br>1. Choose Location<br>1. Post the Mood
+General Flow|1. Choose Add Mood<br>2. Choose Location<br>3. Post the Mood
 Exceptions| Location cannot be found (GPS?)
 Tests|Is the location the participants current location?
 
@@ -366,7 +366,7 @@ Goal| To see a map that contains mood events, in the user’s mood history list,
 Trigger| User opens map and chooses to show moods from mood history list
 Precondition| 
 Postcondition| Map containing mood events from mood history list at their respective locations are shown
-General Flow|1. Choose Map<br>1. Choose ‘my history’ option<br>1. Map is shown with mood events from mood history list
+General Flow|1. Choose Map<br>2. Choose ‘my history’ option<br>3. Map is shown with mood events from mood history list
 Exceptions| No mood events exist with mapping
 Tests| Does the map contain all mood events from the filtered mood history list?<br>Does the map contain mood events not from the filtered mood history list?
 
@@ -381,7 +381,7 @@ Goal| To show a map that contains mood events, in the user’s mood following li
 Trigger| User opens maps and chooses to show moods from mood following list
 Precondition| Want to see the map of Mood
 Postcondition| Map containing mood events from mood following list at their respective locations are shown
-General Flow| 1. Choose Map<br>1. Choose ‘following’ option<br>1. Map is shown with mood event from following list<br>1. Return 
+General Flow| 1. Choose Map<br>2. Choose ‘following’ option<br>3. Map is shown with mood event from following list<br>4. Return 
 Exceptions| No mood events exist with mapping
 Tests| Does the map contain all mood events from the filtered mood following list?<br>Doe the map contain mood events not from the filtered mood following list?
 
@@ -398,7 +398,7 @@ Goal| Show Mood event that is recently posted and within 5km of current location
 Trigger| Add location distance as a filter
 Precondition| 1
 Postcondition| Map is shown with Moods satisfy the requirements
-General Flow|1. Choose filter<br>1. Set furthest distance of moods to show<br>1. Map is shown with mood event recently added within filtered distance
+General Flow|1. Choose filter<br>2. Set furthest distance of moods to show<br>3. Map is shown with mood event recently added within filtered distance
 Exceptions| No mood events exist with mapping
 Tests| Do the mood events have a location?<br>Is the location 5km of our current location?
 
@@ -416,7 +416,7 @@ Goal| Modification made to mood event offline will be sent online when connected
 Trigger| Obtained connection to internet
 Precondition| Modified mood event offline
 Postcondition| Modification synchronized
-General Flow| 1. User makes changes offline<br>1. User connects to internet<br>1. Changes synchronized
+General Flow| 1. User makes changes offline<br>2. User connects to internet<br>3. Changes synchronized
 Exceptions| ElasticSearch cannot save<br>ElasticSearch cannot load
 Tests| When online, were the changes synchronized?
 
