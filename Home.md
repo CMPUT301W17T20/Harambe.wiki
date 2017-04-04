@@ -5,7 +5,7 @@ Consolidating down the social user experience into an app that focuses on the fu
 
 You can find our release plan, storyboard and requirement specification to the right and our promotional video below.
    
-[![Alt text](https://img.youtube.com/vi/LMDiMKJbO5g/0.jpg)](https://youtu.be/LMDiMKJbO5g)
+[![Alt text](https://img.youtube.com/vi/S49O8O1fGwA/0.jpg)](https://youtu.be/S49O8O1fGwA)
 
 
 ## License
